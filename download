@@ -1,0 +1,8 @@
+# Local database and secrets
+data/*.sqlite
+data/*.sqlite-journal
+.env
+# Never commit user data or submitted messages
+userData/
+contact.txt
+users.csv.php
