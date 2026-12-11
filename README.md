@@ -1,4 +1,4 @@
-# Money Transfer App
+# Money Transfer Website
 
 A PHP and SQL web application for sending **demo funds** between registered users. It is a portfolio project: balances are sample money, and no real payments are processed.
 
